@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Organizador Consola Editable (Colores Personalizados)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Organizador de Consola Editable (Colores Personalizados)</h2>
+  <label>🎨 Color para "sho": 
+    <input type="color" id="colorSho" value="#e6b800">
+  </label><br><br>
+
+  <textarea id="input" placeholder="Pega aquí la salida de la consola..."></textarea><br>
+  <button onclick="organizar()">📂 Organizar</button>
+  <button onclick="limpiar()">🧹 Limpiar</button>
+  <button onclick="copiarTodo()">📋 Copiar todo (con color)</button>
+
+  <div id="output"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
